@@ -1,16 +1,13 @@
 public class lutador {
 
-    // Atributos
     private String nome;
     private String modalidade;
     private double peso;
     private int idade;
 
-    // Construtor vazio
     public lutador() {
     }
 
-    // Construtor com parâmetros
     public lutador(String nome, String modalidade, double peso, int idade) {
         this.nome = nome;
         this.modalidade = modalidade;
@@ -18,12 +15,10 @@ public class lutador {
         this.idade = idade;
     }
 
-    // Método específico
     public void treinar() {
         System.out.println(nome + " esta treinando " + modalidade + ".");
     }
 
-    // Getters e Setters
     public String getNome() {
         return nome;
     }
@@ -56,7 +51,6 @@ public class lutador {
         this.idade = idade;
     }
 
-    // toString
     @Override
     public String toString() {
         return "Nome: " + nome +
